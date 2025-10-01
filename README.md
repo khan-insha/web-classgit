@@ -1,2 +1,3 @@
 # web-classgit
-This is my web git dmo class page
+## class app git 2
+This is my web git demo class page
